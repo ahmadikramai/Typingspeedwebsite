@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TypeRacer — Typing Speed Test</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>type<span>racer</span></h1>
+    <p>Test your typing speed and accuracy</p>
+  </header>
+
+  <div class="container">
+    <div class="stats-bar">
+      <div class="stat" id="timer-stat">
+        <div class="stat-value" id="stat-time">60</div>
+        <div class="stat-label">Seconds</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value" id="stat-wpm">0</div>
+        <div class="stat-label">WPM</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value" id="stat-acc">100%</div>
+        <div class="stat-label">Accuracy</div>
+      </div>
+      <div class="stat">
+        <div class="stat-value" id="stat-chars">0</div>
+        <div class="stat-label">Chars</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button class="time-btn" data-time="15">15s</button>
+      <button class="time-btn active" data-time="60">60s</button>
+      <button class="time-btn" data-time="120">120s</button>
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+
+    <div class="word-display" id="word-display">
+      <div id="words-container"></div>
+    </div>
+
+    <div class="result-screen" id="result-screen">
+      <div class="result-wpm" id="result-wpm">0</div>
+      <div class="result-label">words per minute</div>
+      <div class="result-grid">
+        <div class="result-item">
+          <div class="result-item-val result-accuracy" id="result-acc">100%</div>
+          <div class="result-item-lbl">Accuracy</div>
+        </div>
+        <div class="result-item">
+          <div class="result-item-val result-chars" id="result-chars">0</div>
+          <div class="result-item-lbl">Characters</div>
+        </div>
+        <div class="result-item">
+          <div class="result-item-val result-errors" id="result-errors">0</div>
+          <div class="result-item-lbl">Errors</div>
+        </div>
+      </div>
+      <button class="btn-new" id="btn-try-again">Try Again</button>
+    </div>
+
+    <input type="text" id="typing-input" placeholder="Click here and start typing..." autocomplete="off"
+      autocorrect="off" autocapitalize="off" spellcheck="false">
+
+    <div class="actions">
+      <button class="btn-reset" id="btn-reset">↺ Restart</button>
+      <button class="btn-new" id="btn-new-text">New Text</button>
+    </div>
+
+    <p class="hint">Press <kbd>Tab</kbd> to restart · <kbd>Enter</kbd> for new text</p>
+  </div>
+</body>
+<script src="script.js"></script>
+
+</html>
